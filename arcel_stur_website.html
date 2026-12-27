@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071326">
+  <title>ARCEL STUR — Official Business</title>
+  <meta name="description" content="Website resmi ARCEL STUR. Informasi layanan, katalog, dan pemesanan.">
+  <style>
+    :root{--bg:#050b16;--panel:#0c1930;--panel2:#102443;--blue:#21b7ff;--cyan:#7de0ff;--text:#edf8ff;--muted:#a8bfd2;--line:#1e4265}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 50% -15%,#123d68 0%,var(--bg) 52%);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#061020eF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
+    .brand{font-weight:900;letter-spacing:2px;color:var(--cyan);font-size:1.2rem;text-shadow:0 0 14px #21b7ff66}
+    .links{display:flex;gap:18px;flex-wrap:wrap;font-size:.92rem;color:var(--muted)}
+    .links a:hover{color:var(--cyan)}
+    .hero{padding:76px 0 58px;text-align:center}
+    .tag{display:inline-block;border:1px solid #2679a8;border-radius:99px;padding:5px 13px;color:var(--cyan);font-size:.78rem;letter-spacing:1.5px}
+    h1{font-size:clamp(2.5rem,8vw,5.2rem);line-height:1.04;margin:18px 0;color:#f4fbff;letter-spacing:2px;text-shadow:0 0 28px #21b7ff55}
+    .hero p{max-width:650px;margin:0 auto 25px;color:var(--muted)}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-block;border-radius:10px;padding:11px 18px;font-weight:700;border:1px solid var(--blue);background:linear-gradient(135deg,#087bb9,#1252a0);color:white}
+    .btn.secondary{background:transparent;color:var(--cyan)}
+    section{padding:42px 0}.section-title{text-align:center;margin:0 0 8px;font-size:1.8rem}
+    .sub{text-align:center;color:var(--muted);margin:0 auto 25px;max-width:650px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:linear-gradient(160deg,#102442,#091529);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 12px 30px #0003}
+    .icon{font-size:1.7rem}.card h3{margin:8px 0;color:var(--cyan)}.card p{color:var(--muted);font-size:.94rem}
+    .pill{display:inline-block;border:1px solid #28658c;color:#aeeaff;border-radius:30px;padding:3px 9px;font-size:.75rem}
+    .steps{counter-reset:step}.step{display:flex;gap:14px;align-items:flex-start;margin:15px 0;color:var(--muted)}
+    .num{flex:0 0 32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#0c5b91;color:white;font-weight:bold}
+    .notice{border:1px solid #6b5725;background:#211d12;color:#f4dfaa;padding:15px;border-radius:12px;font-size:.9rem}
+    .contact{text-align:center;background:linear-gradient(135deg,#0c2442,#071326);border:1px solid var(--line);border-radius:18px;padding:30px}
+    footer{text-align:center;color:#8199ad;padding:28px 0;border-top:1px solid var(--line);font-size:.85rem}
+    @media(max-width:760px){.grid{grid-template-columns:1fr}.hero{padding:55px 0 35px}.links{gap:10px;font-size:.82rem}nav{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home">ARCEL STUR</a>
+  <div class="links"><a href="#layanan">Layanan</a><a href="#katalog">Katalog</a><a href="#cara">Cara Pesan</a><a href="#aturan">Aturan</a><a href="#kontak">Kontak</a></div>
+</nav></div></header>
+<main>
+  <section class="hero wrap" id="home">
+    <span class="tag">OFFICIAL BUSINESS WEBSITE</span>
+    <h1>ARCEL<br><span style="color:var(--blue)">STUR</span></h1>
+    <p>Selamat datang di website ARCEL STUR. Temukan informasi layanan, cek ketersediaan, dan hubungi admin melalui kanal resmi.</p>
+    <div class="actions"><a class="btn" href="#layanan">Lihat Layanan</a><a class="btn secondary" href="#kontak">Hubungi Admin</a></div>
+  </section>
+  <section class="wrap" id="layanan">
+    <h2 class="section-title">Layanan Kami</h2><p class="sub">Pilih layanan untuk melihat informasi lebih lanjut. Ketersediaan dan ketentuan perlu dikonfirmasi sebelum transaksi.</p>
+    <div class="grid">
+      <article class="card"><div class="icon">🎮</div><span class="pill">LAYANAN 01</span><h3>Rental EPEP</h3><p>Informasi layanan rental akun/game. Detail durasi, harga, dan syarat penggunaan dikonfirmasi dengan admin.</p><a class="btn secondary" href="https://wa.me/628818680716?text=Halo%20Admin%20ARCEL%20STUR%2C%20saya%20ingin%20bertanya%20tentang%20Rental%20EPEP." target="_blank" rel="noopener">Tanya layanan →</a></article>
+      <article class="card"><div class="icon">🔐</div><span class="pill">LAYANAN 02</span><h3>Rekber</h3><p>Informasi bantuan transaksi. Prosedur, biaya, batas tanggung jawab, dan keamanan harus disepakati tertulis terlebih dahulu.</p><a class="btn secondary" href="https://wa.me/628818680716?text=Halo%20Admin%20ARCEL%20STUR%2C%20saya%20ingin%20bertanya%20tentang%20layanan%20Rekber." target="_blank" rel="noopener">Tanya layanan →</a></article>
+      <article class="card"><div class="icon">📦</div><span class="pill">LAYANAN 03</span><h3>Stok Akun</h3><p>Lihat katalog dan harga akun. Pastikan ketersediaan serta ketentuan akun dikonfirmasi sebelum transaksi.</p><a class="btn secondary" href="#katalog">Lihat katalog →</a></article>
+    </div>
+  </section>
+
+  <section class="wrap" id="katalog">
+    <h2 class="section-title">Katalog Akun</h2>
+    <p class="sub">Harga dan stok di bawah ini masih berupa kolom yang perlu kamu isi. Jangan tampilkan produk sebagai tersedia sebelum stok dan detailnya benar-benar diperiksa.</p>
+    <div class="grid">
+      <article class="card">
+        <span class="pill">PRODUK 01</span><h3>Nama Akun 1</h3>
+        <p>Detail akun: [isi detail yang aman untuk dipublikasikan]</p>
+        <p><b>Harga: Rp[isi harga]</b><br><span class="pill">Status: [Tersedia / Habis]</span></p>
+        <a class="btn secondary" href="https://wa.me/628818680716?text=Halo%20Admin%20ARCEL%20STUR%2C%20saya%20ingin%20bertanya%20tentang%20Nama%20Akun%201." target="_blank" rel="noopener">Tanya produk →</a>
+      </article>
+      <article class="card">
+        <span class="pill">PRODUK 02</span><h3>Nama Akun 2</h3>
+        <p>Detail akun: [isi detail yang aman untuk dipublikasikan]</p>
+        <p><b>Harga: Rp[isi harga]</b><br><span class="pill">Status: [Tersedia / Habis]</span></p>
+        <a class="btn secondary" href="https://wa.me/628818680716?text=Halo%20Admin%20ARCEL%20STUR%2C%20saya%20ingin%20bertanya%20tentang%20Nama%20Akun%202." target="_blank" rel="noopener">Tanya produk →</a>
+      </article>
+      <article class="card">
+        <span class="pill">PRODUK 03</span><h3>Nama Akun 3</h3>
+        <p>Detail akun: [isi detail yang aman untuk dipublikasikan]</p>
+        <p><b>Harga: Rp[isi harga]</b><br><span class="pill">Status: [Tersedia / Habis]</span></p>
+        <a class="btn secondary" href="https://wa.me/628818680716?text=Halo%20Admin%20ARCEL%20STUR%2C%20saya%20ingin%20bertanya%20tentang%20Nama%20Akun%203." target="_blank" rel="noopener">Tanya produk →</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap" id="cara">
+    <h2 class="section-title">Cara Pemesanan</h2><p class="sub">Alur sederhana agar informasi pesanan jelas bagi kedua pihak.</p>
+    <div class="card steps">
+      <div class="step"><span class="num">1</span><div><b>Pilih layanan</b><br>Pelajari keterangan layanan dan tanyakan ketersediaannya.</div></div>
+      <div class="step"><span class="num">2</span><div><b>Konfirmasi detail</b><br>Minta rincian harga, durasi, aturan, dan ketentuan tertulis sebelum menyetujui.</div></div>
+      <div class="step"><span class="num">3</span><div><b>Periksa keamanan</b><br>Jangan pernah membagikan kata sandi, kode OTP, atau data pemulihan.</div></div>
+      <div class="step"><span class="num">4</span><div><b>Simpan bukti komunikasi</b><br>Simpan kesepakatan dan bukti transaksi. Hentikan proses jika ada hal yang terasa tidak aman.</div></div>
+    </div>
+  </section>
+  <section class="wrap" id="aturan">
+    <h2 class="section-title">Aturan & Keamanan</h2><p class="sub">Mohon baca sebelum menggunakan layanan.</p>
+    <div class="notice">Website ini merupakan halaman informasi. Pastikan semua layanan mematuhi ketentuan game/platform terkait. Jangan kirim password atau OTP kepada siapa pun. Untuk transaksi, minta bantuan orang tua/wali dan jangan melakukan pembayaran jika identitas, aturan, atau risikonya belum jelas. Layanan rekber bukan jaminan bebas risiko.</div>
+  </section>
+  <section class="wrap" id="kontak">
+    <div class="contact">
+      <h2 class="section-title">Hubungi ARCEL STUR</h2>
+      <p class="sub">Hubungi admin melalui WhatsApp untuk pertanyaan layanan, harga, dan ketersediaan.</p>
+      <div class="actions"><a class="btn" href="https://wa.me/628818680716" target="_blank" rel="noopener">WhatsApp Admin</a><a class="btn secondary" href="https://www.tiktok.com/@arya.regionpemalang" target="_blank" rel="noopener">TikTok: @arya.regionpemalang</a></div>
+      <p style="color:var(--muted);font-size:.82rem;margin-top:18px">Email bisnis: tambahkan alamat email resmi jika sudah tersedia.</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> ARCEL STUR. Semua hak dilindungi.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
